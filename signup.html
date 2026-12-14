@@ -1,18 +1,38 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <title>التسجيل</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب جديد</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>التسجيل</h1>
-  <form id="signupForm">
-    <label>اسم المستخدم: <input type="text" name="username" required></label><br>
-    <label>البريد الإلكتروني: <input type="email" name="email" required></label><br>
-    <label>كلمة المرور: <input type="password" name="password" required></label><br>
-    <button type="submit">تسجيل</button>
-  </form>
-  <script src="js/app.js"></script>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h2>إنشاء حساب</h2>
+                <p>أنشئ حسابك الجديد وابدأ رحلت معنا اليوم</p>
+            </div>
+            <form action="welcome.html" method="GET">
+                <div class="form-group">
+                    <label for="fullname">الاسم الكامل</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="أدخل اسمك الكامل" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">كلمة المرور</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">تسجيل حساب</button>
+            </form>
+            <div style="text-align: center; margin-top: 1.5rem;">
+                <p style="color: var(--text-muted); font-size: 0.9rem;">لديك حساب بالفعل؟ <a href="login.html" style="color: var(--primary); font-weight: 600; text-decoration: none;">سجل دخولك</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
 </body>
 </html>
