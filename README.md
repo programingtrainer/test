@@ -1,3 +1,18 @@
-# Test
+# برنامج التدريب
 
-Repository initialized for My Agents GitHub approval testing.
+هذا المشروع هو مثال على موقع ويب ثابت يوضح صفحات التسجيل، تسجيل الدخول، الترحيب، ولوحة التحكم.
+
+## الملفات
+
+- `index.html` – الصفحة الرئيسية
+- `signup.html` – صفحة التسجيل
+- `login.html` – صفحة تسجيل الدخول
+- `welcome.html` – صفحة الترحيب
+- `dashboard.html` – لوحة التحكم
+- `css/style.css` – تنسيق الصفحة
+- `js/app.js` – وظائف بسيطة للـ JS
+- `README.md` – هذا الملف
+
+## تشغيل
+
+افتح أي من الملفات HTML في متصفحك لتجربة الموقع.
